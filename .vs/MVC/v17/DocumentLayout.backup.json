@@ -1,0 +1,88 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "G:\\iti\\16-MVC\\MVC\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{1C047819-330F-4683-A01D-E61D6787263F}|D2\\D2.csproj|g:\\iti\\16-mvc\\mvc\\d2\\views\\instructor\\newinstructor.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{1C047819-330F-4683-A01D-E61D6787263F}|D2\\D2.csproj|solutionrelative:d2\\views\\instructor\\newinstructor.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1C047819-330F-4683-A01D-E61D6787263F}|D2\\D2.csproj|g:\\iti\\16-mvc\\mvc\\d2\\controllers\\instructorcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1C047819-330F-4683-A01D-E61D6787263F}|D2\\D2.csproj|solutionrelative:d2\\controllers\\instructorcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1C047819-330F-4683-A01D-E61D6787263F}|D2\\D2.csproj|g:\\iti\\16-mvc\\mvc\\d2\\views\\instructor\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{1C047819-330F-4683-A01D-E61D6787263F}|D2\\D2.csproj|solutionrelative:d2\\views\\instructor\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1C047819-330F-4683-A01D-E61D6787263F}|D2\\D2.csproj|g:\\iti\\16-mvc\\mvc\\d2\\controllers\\traineecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1C047819-330F-4683-A01D-E61D6787263F}|D2\\D2.csproj|solutionrelative:d2\\controllers\\traineecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 2,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "TraineeController.cs",
+              "DocumentMoniker": "G:\\iti\\16-MVC\\MVC\\D2\\Controllers\\TraineeController.cs",
+              "RelativeDocumentMoniker": "D2\\Controllers\\TraineeController.cs",
+              "ToolTip": "G:\\iti\\16-MVC\\MVC\\D2\\Controllers\\TraineeController.cs",
+              "RelativeToolTip": "D2\\Controllers\\TraineeController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-28T10:26:46.898Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "G:\\iti\\16-MVC\\MVC\\D2\\Views\\Instructor\\Index.cshtml",
+              "RelativeDocumentMoniker": "D2\\Views\\Instructor\\Index.cshtml",
+              "ToolTip": "G:\\iti\\16-MVC\\MVC\\D2\\Views\\Instructor\\Index.cshtml",
+              "RelativeToolTip": "D2\\Views\\Instructor\\Index.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-09-28T09:44:39.195Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "newInstructor.cshtml",
+              "DocumentMoniker": "G:\\iti\\16-MVC\\MVC\\D2\\Views\\Instructor\\newInstructor.cshtml",
+              "RelativeDocumentMoniker": "D2\\Views\\Instructor\\newInstructor.cshtml",
+              "ToolTip": "G:\\iti\\16-MVC\\MVC\\D2\\Views\\Instructor\\newInstructor.cshtml",
+              "RelativeToolTip": "D2\\Views\\Instructor\\newInstructor.cshtml",
+              "ViewState": "AgIAADYAAAAAAAAAAAAiwE4AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-09-28T09:25:52.229Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "InstructorController.cs",
+              "DocumentMoniker": "G:\\iti\\16-MVC\\MVC\\D2\\Controllers\\InstructorController.cs",
+              "RelativeDocumentMoniker": "D2\\Controllers\\InstructorController.cs",
+              "ToolTip": "G:\\iti\\16-MVC\\MVC\\D2\\Controllers\\InstructorController.cs",
+              "RelativeToolTip": "D2\\Controllers\\InstructorController.cs",
+              "ViewState": "AgIAADAAAAAAAAAAAAAiwEgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-28T09:24:50.496Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,20 @@
+﻿@model D2.Models.Instructor
+
+@{
+    ViewData["Title"] = "Instructor Details";
+}
+
+<div class="card mx-auto mt-4" style="width: 20rem;">
+    <img src="~/img/@Model.Image" style="width:50px; margin: 0 auto;" class="card-img-top" alt="@Model.Name" style="height:200px; object-fit:cover;" />
+
+    <div class="card-body">
+        <h5 class="card-title">@Model.Name</h5>
+        <p class="card-text"><strong>ID:</strong> @Model.ID</p>
+        <p class="card-text"><strong>Salary:</strong> @Model.Salary</p>
+        <p class="card-text"><strong>Address:</strong> @Model.Address</p>
+    </div>
+
+    <div class="card-footer text-center">
+        <a href="@Url.Action("Index")" class="btn btn-secondary w-100">Back to List</a>
+    </div>
+</div>

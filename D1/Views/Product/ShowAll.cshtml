@@ -1,0 +1,26 @@
+﻿
+
+<table>
+    <tr>
+        <th>ID</th>
+        <th>Name</th>
+        <th>Description</th>
+        <th>Price</th>
+        <th>Image</th>
+    </tr>
+@foreach(var prod in Model)
+{
+        <tr>
+            <td>@prod.ID</td>
+            <td>@prod.Name</td>
+            <td>@prod.Description</td>
+            <td>@prod.Price</td>
+            <td>
+                <a href="@Url.Action("ProductCard", "Product", new { id = prod.ID })" target="_self">
+                    <img src="~/imgs/@prod.Image" alt="@prod.Name" width="100" />
+                </a>
+            </td>
+        </tr>
+	
+}
+</table>

@@ -1,0 +1,32 @@
+﻿
+@{
+    ViewData["Title"] = "Index";
+}
+
+@model List<Instructor>
+
+<a asp-action="newInstructor" asp-controller="Instructor" class="btn btn-success">New</a>
+<table class="table table-hover table-border">
+
+    <tr>
+        <th>ID</th>
+        <th>Name</th>
+        <th>Salary</th>
+        <th>Image</th>
+        <th>Address</th>
+        <th>Details</th>
+        
+    </tr>
+    @foreach(var item in Model)
+    {
+        <tr>
+            <td>@item.ID</td>
+            <td>@item.Name</td>
+            <td>@item.Salary</td>
+            <td><img style="width:50px;" src="~/img/@item.Image" /></td>
+            <td>@item.Address</td>
+            <td><a href="@Url.Action("Details",new {id=item.ID})" target="_self">@item.Name Details</a></td>
+
+        </tr>
+    }
+</table>

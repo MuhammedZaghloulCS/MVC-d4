@@ -1,0 +1,12 @@
+﻿@model D1.Models.Product
+
+<div class="container mt-5">
+    <div class="card mx-auto shadow" style="width: 22rem;">
+        <img class="card-img-top" src="~/imgs/@Model.Image" alt="@Model.Name" />
+        <div class="card-body text-center">
+            <h4 class="card-title">@Model.Name</h4>
+            <p class="card-text">@Model.Description</p>
+            <h5 class="text-success">$@Model.Price</h5>
+        </div>
+    </div>
+</div>

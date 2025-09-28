@@ -1,0 +1,22 @@
+﻿
+@{
+    ViewData["Title"] = "LastInquery";
+}
+@model TraineeStatusViewModel
+
+
+<table class="table table-hover table-bordered">
+    <tr>
+        <th>Name</th>
+        <th>Course</th>
+        <th>Status</th>
+        <th>Degree</th>
+    </tr>
+    <tr class="@Model.Color">
+        <td>@Model.Name</td>
+        <td>@Model.Course</td>
+        <td>@Model.Status</td>
+        <td>@Model.Degree</td>
+    </tr>
+</table>
+
